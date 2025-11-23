@@ -1,0 +1,17 @@
+/vendor/
+composer.phar
+composer.lock
+.env
+.env.backup
+*.sqlite
+*.sqlite3
+/data/*.db
+*.log
+/logs/
+/cache/
+.idea/
+.vscode/
+*.swp
+.DS_Store
+/uploads/*
+!/uploads/.gitkeep
