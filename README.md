@@ -10,9 +10,21 @@ A secure, feature-rich web interface for Ollama AI models built with PHP. No Nod
 
 > ℹ️ This app needs a PHP backend (and an Ollama server) to run, so there is no static online demo. Here is how it looks:
 
-| Chat interface | Login | Registration |
-|:---:|:---:|:---:|
-| ![Chat](docs/screenshots/chat.png) | ![Login](docs/screenshots/login.png) | ![Registration](docs/screenshots/register.png) |
+### 💬 Chat interface
+
+| Conversation | Empty state |
+|:---:|:---:|
+| ![Conversation](docs/screenshots/chat-conversation.png) | ![Empty chat](docs/screenshots/chat.png) |
+
+### ⚙️ Settings
+
+![Settings](docs/screenshots/settings.png)
+
+### 🔐 Authentication
+
+| Login | Registration |
+|:---:|:---:|
+| ![Login](docs/screenshots/login.png) | ![Registration](docs/screenshots/register.png) |
 
 ## ✨ Key Features
 
