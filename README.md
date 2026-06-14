@@ -6,6 +6,14 @@ A secure, feature-rich web interface for Ollama AI models built with PHP. No Nod
 ![PHP](https://img.shields.io/badge/PHP-%3E%3D7.4-777BB4.svg)
 ![License](https://img.shields.io/badge/license-MIT-green.svg)
 
+## 📸 Screenshots
+
+> ℹ️ This app needs a PHP backend (and an Ollama server) to run, so there is no static online demo. Here is how it looks:
+
+| Chat interface | Login | Registration |
+|:---:|:---:|:---:|
+| ![Chat](docs/screenshots/chat.png) | ![Login](docs/screenshots/login.png) | ![Registration](docs/screenshots/register.png) |
+
 ## ✨ Key Features
 
 ### 🔐 Advanced Security
